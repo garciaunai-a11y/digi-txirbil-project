@@ -1,0 +1,49 @@
+
+# Dependencias
+node_modules/
+.pnp/
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Producción
+.vercel/
+
+# Variables de entorno (claves y contraseñas)
+.env
+.env.*
+!.env.example
+
+# Archivos de configuración local
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Cobertura de tests
+coverage/
+
+# Cachés
+.cache/
+.turbo/
+
+# Archivos temporales
+tmp/
+temp/
